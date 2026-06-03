@@ -81,7 +81,3 @@ The dashboard successfully transforms raw social media data into actionable insi
 ## Author
 
 **Dhanush G**  
-
-## License
-
-MIT License
